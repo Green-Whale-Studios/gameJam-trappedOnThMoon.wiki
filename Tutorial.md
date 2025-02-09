@@ -16,4 +16,4 @@ Press I at any time to access inventory - to see resources available, cycle thro
 
 ## Weapons:
 
-To switch between weapons, use the A key. To shoot, use the arrow keys
+To switch between weapons, use the E and Q keys. To shoot, use the arrow keys
