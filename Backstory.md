@@ -1,0 +1,1 @@
+You are trapped on the moon by the Interstellar Miners Cooperation. You need to collect resources from the moon to buy your freedom. But... this moon is not all it seems - it has already been colonised by life - magical lizards lurk in caves and dragon-like beings roam the skies.
