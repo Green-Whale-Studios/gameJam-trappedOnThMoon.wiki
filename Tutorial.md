@@ -17,3 +17,15 @@ Press I at any time to access inventory - to see resources available, cycle thro
 ## Weapons:
 
 To switch between weapons, use the E and Q keys. To shoot, use the arrow keys
+
+### Gun:
+
+Use left/right arrow keys to shoot
+
+### Airstrike:
+
+Use any (hopefully) of the arrow keys to fire an airstrike at the nearest enemy
+
+### Magic Flamethrower:
+
+This is a weird one - it creates fire and sprays it in all directions - kinda OP
