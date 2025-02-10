@@ -29,3 +29,5 @@ Use any (hopefully) of the arrow keys to fire an airstrike at the nearest enemy
 ### Magic Flamethrower:
 
 This is a weird one - it creates fire and sprays it in all directions - kinda OP
+
+#### Note: if you spam this, the game breaks
